@@ -15,6 +15,12 @@
 </details>
 
 <details>
+    <summary><h4>Getting a `No module named 'audioop'` error?</h4></summary>
+    <p>This is because as per Python 3.13, `audioop` has been removed from the standard library (see https://docs.python.org/3/whatsnew/3.13.html#whatsnew313-pep594).</p>
+    <p>discord.py officially doesn't support Python 3.13, it is therefore recommended to **downgrade** your Python installation to **3.12** so that you do not face this issue or eventually other issues later on while coding your bot.</p>
+</details>
+
+<details>
     <summary><h4>Seeing twice the same slash command?</h4></summary>
     If you see twice the same slash command for the bot this means that you have both <strong>global</strong> and <strong>guild</strong> commands. You will need to <code>unsync</code> them from either the global scope or the guild scope - this can be done with
     <pre>@Bot unsync <guild/global></pre>
@@ -69,6 +75,3 @@
     💡 <i>If you believe a <strong>core functionality</strong> of <code>discord.py</code> is missing and not showcased in the template you are free to create an <a href="https://github.com/kkrypt0nn/Python-Discord-Bot-Template/issues/new/choose">issue</a> or <a href="https://github.com/kkrypt0nn/Python-Discord-Bot-Template/discussions/categories/ideas">discussion</a> that follows the <a href="https://github.com/kkrypt0nn/Python-Discord-Bot-Template/blob/main/CONTRIBUTING.md">contributing guidelines</a>.</i>
     </blockquote>
 </details>
-
-
-
