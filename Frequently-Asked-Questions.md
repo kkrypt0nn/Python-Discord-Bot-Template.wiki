@@ -13,11 +13,6 @@ If slash commands are not showing up upon the first start of the bot this is per
 * If you use `sync guild` the slash commands will only be available **in the current guild** where you've executed the command - this is perfect for testing your commands.
 * If you use `sync global` the slash commands will be available in **all guilds across all servers** your bot is in - ideally you'd do that once you are sure the commands are working and you want to make them globally available.
 
-## Getting a `No module named 'audioop'` error?
-This is because as per Python 3.13, `audioop` has been removed from the standard library (see https://docs.python.org/3/whatsnew/3.13.html#whatsnew313-pep594).
-
-discord.py officially doesn't support Python 3.13, it is therefore recommended to **downgrade** your Python installation to **3.12** so that you do not face this issue or eventually other issues later on while coding your bot.
-
 ## Seeing twice the same slash command?
 If you see twice the same slash command for the bot this means that you have both **global** and **guild** commands. You will need to `unsync` them from either the global scope or the guild scope - this can be done with
 
